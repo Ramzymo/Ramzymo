@@ -1,41 +1,23 @@
-### Hi, I'm Ramzy 👋
+# Ramzy Mohamed Ahmed
 
-I'm a Computer Science student at **Egyptian Japanese University (E-JUST)** building toward a remote career in **Python development and AI automation**.
+Computer Science student at E-JUST (class of 2027) and Assistant Manager at VAPCO-NDT, in Alexandria, Egypt.
+I build software that runs on real hardware.
 
-I build tools that eliminate repetitive work for businesses — inbox triage, report generation, web scraping, workflow integration. Currently shipping my first major portfolio project: **InboxIQ**, an AI-powered Gmail triage and reply assistant.
+## Projects
 
----
-
-#### 🛠️ What I work with
-
-**Languages:** Python · JavaScript · C++ · HTML · CSS · SQL  
-**Backend:** FastAPI · REST APIs · OAuth 2.0 · SQLite  
-**Frontend:** React (learning) · Tailwind CSS · Vanilla JS  
-**AI & Automation:** Gemini API · LLM prompt engineering · Web scraping · API integration  
-**Tools:** Git · Vercel · Render · Linux
-
----
-
-#### 🚀 What I'm building right now
-
-| Project | What it does | Status |
+| Project | What it is | Built with |
 |---|---|---|
-| **InboxIQ** | AI-powered Gmail triage + reply assistant. FastAPI + React + Gemini. | 🛠️ In progress |
-| Portfolio site | Personal site at ramzymo.vercel.app | 🛠️ Shipping this month |
+| [ESP32 rover with arm](https://github.com/Ramzymo/esp32-rover-arm) | Phone-driven car with a 4-joint arm and live camera, on its own Wi-Fi | C++, ESP32, ESP32-CAM |
+| [MPI heat diffusion](https://github.com/Ramzymo/mpi-heat-diffusion) | 2D heat simulation split across processes and machines | C++, MPI |
+| [Web load cell](https://github.com/Ramzymo/load-cell-) | Weighing scale that serves live readings to a browser | ESP8266, HX711 |
+| [Finance tracker](https://github.com/Ramzymo/finance-tracker) | Android app that logs spending from bank SMS | Java, WebView, GitHub Actions |
+| [Shorts automation](https://github.com/Ramzymo/ai-shorts-automation) | Scaffold for a video editing and publishing pipeline | TypeScript, React, Python, FFmpeg |
+| [VAPCO-NDT website](https://vapco-ndt.com) | Company site for NDT equipment and inspection services | Web |
 
----
+## Tools
 
-#### 📫 Contact
+C++ · Java · Python · JavaScript · TypeScript · HTML/CSS · React · ESP32/ESP8266 · Arduino · MPI
 
-- 📧ramzy.elhadad@ejust.edu.eg
+## Contact
 
-- - 🌐 Portfolio: [ramzymo.vercel.app](https://ramzymo.vercel.app) *(coming soon)*
- 
-  - ---
-
-  #### 🎯 Open to
-
-  Remote freelance projects · Junior Python developer roles · Internship opportunities · AI automation consulting
-
-  *Based in Alexandria, Egypt. Comfortable across European, US, and Gulf time zones.*
-  
+ramzy.elhadad@ejust.edu.eg · [Portfolio](https://ramzymo.vercel.app)
